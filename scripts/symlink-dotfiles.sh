@@ -51,6 +51,12 @@ symlink_ghostty() {
 echo "🔗 Dotfile Symlinks"
 echo ""
 
+# Fall back to install-all if gum not available
+if [[ "$INSTALL_ALL" != "true" ]] && ! command -v gum &>/dev/null; then
+    echo "gum not found, symlinking all dotfiles..."
+    INSTALL_ALL=true
+fi
+
 if [[ "$INSTALL_ALL" == "true" ]]; then
     symlink_zsh
     symlink_git

@@ -44,6 +44,12 @@ echo ""
 FORMULAE=($(get_formulae))
 CASKS=($(get_casks))
 
+# Fall back to install-all if gum not available
+if [[ "$INSTALL_ALL" != "true" ]] && ! command -v gum &>/dev/null; then
+    echo "gum not found, installing all packages..."
+    INSTALL_ALL=true
+fi
+
 if [[ "$INSTALL_ALL" == "true" ]]; then
     echo "Installing all packages..."
     install_selected "formula" "${FORMULAE[@]}"

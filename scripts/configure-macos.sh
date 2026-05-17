@@ -8,6 +8,12 @@ REPO_DIR="$(dirname "$SCRIPT_DIR")"
 DRY_RUN="${DRY_RUN:-false}"
 INSTALL_ALL="${INSTALL_ALL:-false}"
 
+# Fall back to install-all if gum not available
+if [[ "$INSTALL_ALL" != "true" ]] && ! command -v gum &>/dev/null; then
+    echo "gum not found, applying all macOS preferences..."
+    INSTALL_ALL=true
+fi
+
 run_macos_script() {
     local script="$1"
     local name="$2"
