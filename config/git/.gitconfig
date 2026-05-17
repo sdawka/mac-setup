@@ -1,0 +1,11 @@
+[user]
+	name = Sahil Dawka
+	email = me@sahil.pro
+[url "https://github.com/"]
+	insteadOf = git@github.com:
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[core]
+	excludesfile = ~/.gitignore_global
