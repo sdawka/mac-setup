@@ -5,7 +5,7 @@ One-liner setup for a new Mac with interactive package selection.
 ## Quick Start
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/mac-setup/main/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sdawka/mac-setup/main/setup.sh | bash
 ```
 
 ## Options

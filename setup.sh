@@ -55,7 +55,7 @@ else
         # Create mock structure for dry run
         mkdir -p "$REPO_DIR/scripts" "$REPO_DIR/macos"
     else
-        git clone https://github.com/YOUR_USERNAME/mac-setup.git "$REPO_DIR"
+        git clone https://github.com/sdawka/mac-setup.git "$REPO_DIR"
     fi
 fi
 
